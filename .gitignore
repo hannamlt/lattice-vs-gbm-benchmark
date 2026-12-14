@@ -1,0 +1,6 @@
+.DS_Store
+MANIFEST.txt
+docs/build/
+__pycache__/
+*.jl.cov
+dist/

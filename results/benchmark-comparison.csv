@@ -1,0 +1,3 @@
+benchmark,trading_days,sale_price_to_match_benchmark,lattice_probability,successful_nodes,total_nodes,gbm_probability
+0.05,126,279.19248706670555,0.6290593997369098,59,127,0.5635017473868806
+0.01,126,273.6641054199982,0.6942518665569098,60,127,0.605258735214911
