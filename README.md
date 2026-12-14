@@ -1,6 +1,6 @@
-# PS2: What Is the Probability of Beating a Benchmark?
+# What Is the Probability of Beating a Benchmark?
 
-*CHEME 5660 · Cornell University · Fall 2026 · Advanced track · Julia*
+*Cornell CHEME 5660, Problem Set 2 · Fall 2026 · Advanced track · Julia*
 
 If I buy Apple (AAPL) shares at the end of 2025, what is the probability that selling them 21, 63 or 126 trading days later beats a 5% risk-free benchmark? This problem set answers that question with two price models fitted to 2025 data (a binomial lattice and geometric Brownian motion), then checks the forecasts against what actually happened in 2026.
 
